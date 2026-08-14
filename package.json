@@ -1,7 +1,7 @@
 {
   "name": "koishi-plugin-qq-menu",
   "description": "在机器人本地设置官方机器人菜单和快捷指令",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
@@ -9,14 +9,31 @@
     "dist"
   ],
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json && koishi-console build .",
+    "build:console": "koishi-console build ."
+  },
   "keywords": [
     "chatbot",
     "koishi",
     "plugin"
   ],
-  "devDependencies": {},
+  "devDependencies": {
+    "@koishijs/client": "^5.30.11",
+    "@koishijs/plugin-console": "^5.30.11",
+    "@satorijs/adapter-qq": "^4.10.1",
+    "koishi": "^4.18.11"
+  },
   "peerDependencies": {
-    "koishi": "4.18.11"
+    "@koishijs/plugin-console": "^5.30.11",
+    "koishi": "^4.18.11"
+  },
+  "koishi": {
+    "service": {
+      "required": [
+        "console"
+      ]
+    }
   }
 }

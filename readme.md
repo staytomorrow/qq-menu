@@ -1,5 +1,11 @@
 # koishi-plugin-qq-menu
 
-[![npm](https://img.shields.io/npm/v/koishi-plugin-qq-menu?style=flat-square)](https://www.npmjs.com/package/koishi-plugin-qq-menu)
+在 Koishi 控制台中管理 QQ 官方机器人的自定义菜单和多场景指令面板。
 
-在机器人本地设置官方机器人菜单和快捷指令
+插件直接复用 QQ 适配器已经建立的认证客户端，不需要重复配置 AppID 或密钥。启用后，在控制台打开“机器人菜单”页面即可：
+
+- 读取、编辑和更换机器人全局自定义菜单
+- 管理单聊、群聊、文字子频道和频道私信的指令面板
+- 创建、更新、删除面板，并维护指定用户或群的 OpenID 关联
+
+需要同时启用 Koishi 控制台与 QQ 适配器，页面操作权限为 4。
